@@ -1,38 +1,66 @@
-EX-04 Slot Time Table using CSS and HTML
 
-AIM
+# EX-04 - Slot Time Table
 
-To write a html webpage page to display your slot timetable.
+## Project Title
+SmartTimetable - Semester Slot Timetable Website
 
-ALGORITHM
+## Aim
+To develop a website using Django to display the semester timetable in a structured and user-friendly format.
 
-STEP 1
-Create a Django-admin Interface.
+## Technologies Used
+- Python
+- Django
+- HTML5
+- CSS3
+- SQLite
+- Visual Studio Code
 
-STEP 2
-Create an App inside the Django project.
+## Project Description
+SmartTimetable is a Django-based web application developed to display the weekly semester timetable of a student.
 
-STEP 2
-Create a static folder uder the created App and insert HTML code.
+The website includes:
+- College information
+- Student details
+- Weekly timetable from Monday to Saturday
+- Subject information
+- Responsive and attractive user interface
 
-STEP 3
-Create a simple table using <table> tag in html with the relevant attributes.
+## Student Details
+- Name: Dharshini K
+- Register Number: 212226040118
+- Department: Computer Science and Engineering
+- College: Saveetha Engineering College
 
-STEP 4
-Add rows using table row tag.
+## Project Structure
+- smarttimetable/ - Django project
+- timetable/ - Django application
+- templates/ - HTML templates
+- static/ - CSS files
+- manage.py - Django management file
 
-STEP 5
-Add your course schedule using table tag.
+## How to Run the Project
 
-STEP 6
-Execute the program using runserver command.
+1. Clone the repository.
+2. Create and activate a virtual environment.
+3. Install Django:
 
-PROGRAM
+   pip install django
 
-OUTPUT
+4. Apply migrations:
 
-RESULT
+   python manage.py migrate
 
-The program for creating slot timetable using basic HTML tags is executed successfully.
+5. Start the development server:
 
+   python manage.py runserver
 
+6. Open http://127.0.0.1:8000/ in your browser.
+
+## Output
+The website displays the semester timetable and student information.
+
+## GitHub Repository
+https://github.com/mod24cud11101-git/FWAD-EX-04
+
+## Developed By
+Dharshini K

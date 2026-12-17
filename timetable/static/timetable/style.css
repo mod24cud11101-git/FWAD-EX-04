@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f3f0fa;
+    color: #302052;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(45, 25, 80, 0.08);
+}
+
+.header {
+    background: #f8f5ff;
+    border-bottom: 4px solid #56358c;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.college h1 {
+    font-size: 30px;
+    color: #432775;
+}
+
+.college p {
+    color: #777;
+    margin-top: 7px;
+}
+
+.tnea {
+    background: #432775;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.title {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.title h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.title p {
+    color: #888;
+}
+
+.student-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.info-card {
+    background: #f5f0ff;
+    padding: 22px;
+    border-left: 5px solid #7953bb;
+    border-radius: 10px;
+}
+
+.info-card small {
+    color: #888;
+    font-weight: bold;
+}
+
+.info-card h3 {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+.section-title {
+    margin: 25px 0 18px;
+    font-size: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 4px;
+    text-align: center;
+}
+
+th {
+    background: #392365;
+    color: white;
+    padding: 18px 10px;
+    border-radius: 8px;
+}
+
+td {
+    padding: 20px 10px;
+    background: #faf8fd;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.day {
+    background: #eee7ff;
+    color: #432775;
+    font-weight: bold;
+}
+
+.lunch {
+    background: #432775;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.subject-table td {
+    text-align: left;
+    padding: 15px;
+}
+
+.subject-table th {
+    text-align: left;
+}
+
+.footer {
+    margin-top: 35px;
+    padding: 30px;
+    background: #392365;
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.footer p {
+    margin-top: 10px;
+    color: #ddd;
+}
+
+@media (max-width: 750px) {
+    .student-info {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
