@@ -57,7 +57,15 @@ The website includes:
 6. Open http://127.0.0.1:8000/ in your browser.
 
 ## Output
-The website displays the semester timetable and student information.
+
+### Screenshot 1 – College Heading and Student Details
+![Output 1](output/output1.png)
+
+### Screenshot 2 – Weekly Timetable
+![Output 2](output/output2.png)
+
+### Screenshot 3 – Subject Details
+![Output 3](output/output3.png)
 
 ## GitHub Repository
 https://github.com/mod24cud11101-git/FWAD-EX-04
